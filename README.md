@@ -10,7 +10,7 @@ I engineer end-to-end AI systems—from reinforcement learning with verifiable r
 * 🎓 Pursuing a Bachelor of Science (BS) in Data Science and Applications at **IIT Madras** (Class of 2026).
 * 🧠 Currently building post-training pipelines (GRPO/DAPO), zero-abstraction ML implementations, and multimodal vision/audio systems optimized for single-GPU environments.
 * 🏆 Recognized in competitive AI/ML tracks, including **Top 250 in the Microsoft Unlock AI Hackathon** and a **Top 2% leaderboard rank** in ML malware telemetry forecasting.
-* 📫 Reach out: [Email](mailto:yuvraj.gosain2003@gmail.com) | [LinkedIn]((https://www.linkedin.com/in/yuvrajgosain/)) | [Portfolio](https://yuviiitm26.github.io/portfolio/) | [Kaggle](https://www.kaggle.com/yuvrajgosainiitm)
+* 📫 Reach out: [Email](mailto:yuvraj.gosain2003@gmail.com) | [LinkedIn](https://www.linkedin.com/in/yuvrajgosain/) | [Portfolio](https://yuviiitm26.github.io/portfolio/) | [Kaggle](https://www.kaggle.com/yuvrajgosainiitm)
 
 ---
 
